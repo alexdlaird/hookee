@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2020-2025 Alex Laird"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 import threading
 import time

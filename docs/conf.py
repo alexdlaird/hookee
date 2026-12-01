@@ -1,5 +1,4 @@
-__copyright__ = "Copyright (c) 2020-2025 Alex Laird"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 
 import datetime
 import os
@@ -20,7 +19,7 @@ from hookee import __version__
 # -- Project information -----------------------------------------------------
 
 project = "hookee"
-copyright = f"2020-{datetime.date.today().year}, Alex Laird"
+copyright = f"{datetime.date.today().year}, Alex Laird"
 author = "Alex Laird"
 
 # The short X.Y version
