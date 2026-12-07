@@ -2,7 +2,7 @@
 
 SHELL := /usr/bin/env bash
 PYTHON_BIN ?= python
-PROJECT_VENV ?= venv
+PROJECT_VENV ?= .venv
 
 all: local check test
 

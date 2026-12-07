@@ -74,7 +74,7 @@ version = { attr = "hookee.__version__" }
 [tool.pytest.ini_options]
 junit_family = "legacy"
 addopts = [
-    "--ignore=venv",
+    "--ignore=.venv",
     "--durations=0",
     "--durations-min=2",
     "--junitxml=build/test-results/junit.xml"
@@ -82,7 +82,7 @@ addopts = [
 
 [tool.coverage.run]
 omit = [
-    "venv/**",
+    ".venv/**",
     "*/tests/**"
 ]
 
@@ -109,4 +109,4 @@ directory = "build/coverage"
 [tool.flake8]
 max-line-length = 119
 statistics = true
-exclude = "docs/*,venv/*,build/*,dist/*,.egg-info/*"
+exclude = "docs/*,.venv/*,build/*,dist/*,.egg-info/*"
